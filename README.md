@@ -1,2 +1,54 @@
-# dreamrotten-software-library
-DreamRotten 软件库 —— 61 款开源免费软件的官方下载清单与 SHA256 校验值
+# DreamRotten 软件库
+
+精选 **61 款开源免费软件**，提供官方安装包、版本号、文件体积与 **SHA256 校验值**。
+无捆绑、无广告、界面干净。
+
+🌐 **站点地址：https://dreamrotten.de5.net**
+
+---
+
+## 收录标准
+
+- 开源免费，或闭源但完全免费且好用
+- 口碑良好，无捆绑安装、无弹窗广告
+- 界面干净，不劫持主页、不偷装东西
+
+达不到这三条的，一律不收。
+
+---
+
+## 分类
+
+| 分类 | 站点入口 |
+| --- | --- |
+| 系统维护 | https://dreamrotten.de5.net/c/system |
+| 文件与传输 | https://dreamrotten.de5.net/c/file |
+| 效率工具 | https://dreamrotten.de5.net/c/efficiency |
+| 办公与学习 | https://dreamrotten.de5.net/c/office |
+| 图形与 3D | https://dreamrotten.de5.net/c/graphics |
+| 影音处理 | https://dreamrotten.de5.net/c/media |
+| 开发与 AI | https://dreamrotten.de5.net/c/dev |
+| 下载工具 | https://dreamrotten.de5.net/c/download |
+
+---
+
+## 站点做了什么
+
+- **分平台标注**：每款软件按 Windows / macOS / Android 分别列出当前版本号与安装包体积
+- **校验值**：详情页附 SHA256，下载后可以自行比对，确认文件没被篡改
+- **官方来源**：下载地址一律指向作者官网或 GitHub Releases，不做二次打包
+- **轻量**：纯静态页面，移动端首屏约 245 KiB，无第三方追踪脚本
+
+---
+
+## 关于这个仓库
+
+这个仓库用于公开软件库的收录清单与站点说明，**不托管任何软件的安装包**。
+所有软件版权归各自作者所有，下载请以官网为准并遵守对应许可证。
+
+---
+
+## 联系
+
+- 站点：https://dreamrotten.de5.net
+- 邮箱：1941048739@qq.com
