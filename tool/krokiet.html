@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krokiet 下载 - Rust 写的磁盘清理器</title>
+<meta name="description" content="用 Rust 重写的重复文件与相似图片查找工具（Czkawka 的新界面版），扫描指定目录后列出完全相同的文件、相似图片、空文件夹、损坏文件等。可按哈希、大小、名称、修改时间比对，支持硬链接替换和批量删除。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://20021225.xyz/tool/krokiet" />
+<meta name="theme-color" content="#f2f1ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0b0e" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="DreamRotten 软件库" />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:title" content="Krokiet 下载 - Rust 写的磁盘清理器" />
+<meta property="og:description" content="用 Rust 重写的重复文件与相似图片查找工具（Czkawka 的新界面版），扫描指定目录后列出完全相同的文件、相似图片、空文件夹、损坏文件等。可按哈希、大小、名称、修改时间比对，支持硬链接替换和批量删除。" />
+<meta property="og:url" content="https://20021225.xyz/tool/krokiet" />
+<meta property="og:image" content="https://20021225.xyz/assets/og/krokiet.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Krokiet" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Krokiet 下载 - Rust 写的磁盘清理器" />
+<meta name="twitter:description" content="用 Rust 重写的重复文件与相似图片查找工具（Czkawka 的新界面版），扫描指定目录后列出完全相同的文件、相似图片、空文件夹、损坏文件等。可按哈希、大小、名称、修改时间比对，支持硬链接替换和批量删除。" />
+<meta name="twitter:image" content="https://20021225.xyz/assets/og/krokiet.jpg" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Krokiet","description":"Rust 写的磁盘清理器，查重复文件极快。","applicationCategory":"系统维护","operatingSystem":"Windows, macOS","softwareVersion":"v12.0.2","url":"https://20021225.xyz/tool/krokiet","inLanguage":"zh-CN","sameAs":["https://github.com/qarmin/czkawka"]}</script>
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/base.css">
+<link rel="stylesheet" href="tool.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme:dark)').matches)document.documentElement.dataset.theme='dark';}catch(e){}</script>
+</head>
+<body>
+<div id="bg" aria-hidden="true"></div>
+<nav class="bar" aria-label="面包屑"><div class="wrap">
+  <a class="back" href="/tool/"><span aria-hidden="true">←</span><span>返回</span></a>
+  <nav class="crumb"><a href="/">首页</a><span>/</span><a href="/tool/">全部软件</a><span>/</span><a href="/c/system">系统维护</a><span>/</span><span class="cur">Krokiet</span></nav>
+</div></nav>
+<main>
+  <div class="wrap">
+    <header class="dhead">
+      <span class="mark" style="--c1:#0d9488;--c2:#115e59"><span class="mk-l">K</span><img loading="eager" decoding="async" width="40" height="40" src="/assets/logos/krokiet.webp" alt="Krokiet" onerror="this.remove()"></span>
+      <div>
+        <h1>Krokiet</h1>
+        <p class="sub">Rust 写的磁盘清理器，查重复文件极快。</p>
+        <div class="dtags"><span class="tag">系统维护</span><span class="tag">Windows / macOS</span></div>
+      </div>
+    </header>
+    <div class="cols">
+      <section class="panel">
+        <h2>功能介绍</h2>
+        <span class="hint">系统维护 · Krokiet</span>
+        <p>用 Rust 重写的重复文件与相似图片查找工具（Czkawka 的新界面版），扫描指定目录后列出完全相同的文件、相似图片、空文件夹、损坏文件等。可按哈希、大小、名称、修改时间比对，支持硬链接替换和批量删除。速度快、内存占用低，整理照片和备份盘很实用。</p>
+        <ul class="feat"><li>查找完全重复文件（按哈希 / 大小 / 名称）</li><li>相似图片检测，可调相似度阈值</li><li>空文件夹、空文件扫描</li><li>损坏文件与无效符号链接检测</li><li>大文件、最新文件、临时文件筛选</li><li>扫描结果可分组预览、批量选择</li><li>支持用硬链接替换重复文件节省空间</li><li>多线程扫描，速度较快</li><li>图形界面 + 命令行版本</li><li>开源免费，全平台可用</li></ul>
+      </section>
+      <div>
+        <section class="panel">
+          <h2>下载信息</h2>
+          <div class="specs">
+            <div class="plist"><span class="prow"><b>Windows</b><i>27.4 MB</i><i class="pver">v12.0.2</i></span><span class="prow"><b>macOS</b><i>28.0 MB</i><i class="pver">v12.0.2</i></span></div>
+            <dl class="spec"><dt>GitHub</dt><dd><a class="olink" href="https://github.com/qarmin/czkawka" target="_blank" rel="noopener noreferrer">github.com/qarmin/czkawka</a></dd></dl>
+            
+            <dl class="spec"><dt>更新于</dt><dd>2026-12-13</dd></dl>
+          </div>
+          <div class="dl"><a class="btn-dl" href="https://pan.baidu.com/s/1kkZBZFCDS7_Ic6EXHzqvvg?pwd=ewtq" target="_blank" rel="noopener noreferrer"><span>百度网盘</span></a><a class="btn-dl" href="https://pan.quark.cn/s/cb2a7c07b601?pwd=kYca" target="_blank" rel="noopener noreferrer"><span>夸克网盘</span></a></div>
+        </section>
+        <section class="panel">
+          <h2>同分类的其他软件</h2>
+          <div class="rel-grid"><a class="rel" href="tuba-toolbox"><span class="mark" style="--c1:#1d4ed8;--c2:#0f2f8a"><span class="mk-l">图</span><img loading="eager" decoding="async" width="40" height="40" src="/assets/logos/tuba-toolbox.webp" alt="图吧工具箱" onerror="this.remove()"></span><span>图吧工具箱</span></a><a class="rel" href="wiztree"><span class="mark" style="--c1:#0284c7;--c2:#075985"><span class="mk-l">W</span><img loading="eager" decoding="async" width="40" height="40" src="/assets/logos/wiztree.webp" alt="WizTree" onerror="this.remove()"></span><span>WizTree</span></a><a class="rel" href="dism"><span class="mark" style="--c1:#0d9488;--c2:#115e59"><span class="mk-l">D</span><img loading="eager" decoding="async" width="40" height="40" src="/assets/logos/dism.webp" alt="Dism++" onerror="this.remove()"></span><span>Dism++</span></a></div>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="foot"><a href="/">DreamRotten</a><span> · </span><a href="/tool/">全部软件</a></footer>
+</body>
+</html>
