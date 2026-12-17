@@ -3,7 +3,7 @@
 精选免费与开源软件，提供官方安装包、版本号与文件体积，按平台分别标注。
 无捆绑、无广告、界面干净。
 
-🌐 **站点地址：https://dreamrotten.de5.net**
+🌐 **站点地址：https://20021225.xyz**
 
 ---
 
@@ -21,14 +21,14 @@
 
 | 分类 | 站点入口 |
 | --- | --- |
-| 系统维护 | https://dreamrotten.de5.net/c/system |
-| 文件与传输 | https://dreamrotten.de5.net/c/file |
-| 效率工具 | https://dreamrotten.de5.net/c/efficiency |
-| 办公与学习 | https://dreamrotten.de5.net/c/office |
-| 图形与 3D | https://dreamrotten.de5.net/c/graphics |
-| 影音处理 | https://dreamrotten.de5.net/c/media |
-| 开发与 AI | https://dreamrotten.de5.net/c/dev |
-| 下载工具 | https://dreamrotten.de5.net/c/download |
+| 系统维护 | https://20021225.xyz/c/system |
+| 文件与传输 | https://20021225.xyz/c/file |
+| 效率工具 | https://20021225.xyz/c/efficiency |
+| 办公与学习 | https://20021225.xyz/c/office |
+| 图形与 3D | https://20021225.xyz/c/graphics |
+| 影音处理 | https://20021225.xyz/c/media |
+| 开发与 AI | https://20021225.xyz/c/dev |
+| 下载工具 | https://20021225.xyz/c/download |
 
 ---
 
@@ -52,5 +52,5 @@
 
 ## 联系
 
-- 站点：https://dreamrotten.de5.net
+- 站点：https://20021225.xyz
 - 邮箱：1941048739@qq.com
