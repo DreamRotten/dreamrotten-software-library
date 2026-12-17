@@ -29,6 +29,7 @@
 | 影音处理 | https://20021225.xyz/c/media |
 | 开发与 AI | https://20021225.xyz/c/dev |
 | 下载工具 | https://20021225.xyz/c/download |
+| 浏览器插件 | https://20021225.xyz/c/ext |
 
 ---
 
